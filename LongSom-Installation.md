@@ -1,6 +1,6 @@
 ## Requirements 
 - Python 3.X
-- [Conda](https://conda.io/projects/conda/en/latest/index.html) 27
+- [Conda](https://conda.io/projects/conda/en/latest/index.html) 27.+
 - [Singularity](https://sylabs.io/docs/)
 
 ### Clone repository
@@ -14,22 +14,19 @@ For more information, visit [Snakemake's installation guide](https://snakemake.r
 
 ```bash
 conda install -n base -c conda-forge mamba
-mamba create -c conda-forge -c bioconda -n LongSom snakemake #snakemake-executor-plugin-slurm
+mamba create -c conda-forge -c bioconda -n LongSom snakemake
 ```
 
 ### Activate the environment
 ```bash
 conda activate LongSom
 ```
-This environment should be activated each time you want to use LongSom. If you only want to call SNVs, you're good to go an can
+This environment should be activated each time you want to use LongSom.
 
-### Install Subread (featurecount)
-You can download [Subread](https://sourceforge.net/projects/subread/) and intall it this way:  
+Note: LongSom comes with a Slurm scheduler's profile. If you are planning on using Slurm, please install the Slurm executor:
 ```bash
-wget https://sourceforge.net/projects/subread/files/subread-2.0.6/subread-2.0.6-source.tar.gz
-tar zxvf subread-2.0.6-source.tar.gz
-cd subread-2.0.6-source/src/
-make -f Makefile.Linux
+conda activate LongSom
+mamba install bioconda::snakemake-executor-plugin-slurm
 ```
 
 ### Install CTAT-LR-fusion
@@ -41,7 +38,9 @@ wget https://data.broadinstitute.org/Trinity/CTAT_SINGULARITY/ctat-LR-fusion/cta
 ```
 
 ### Download genome/transcriptome reference
-Note that it is 37GB, and the download + decompression can take some time (1h+ with 10MB/s upload).
+Note that it is 37GB, therefore the download can take some time (1h with 10MB/s upload), and the folder decompression too (~30min).
+
+For more information, please visit [CTAT-LR-fusion's Wiki](https://github.com/TrinityCTAT/CTAT-LR-fusion/wiki#obtaining-and-configuring-the-ctat-genome-lib).
 
 ```
 cd ref
