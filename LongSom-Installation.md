@@ -48,3 +48,4 @@ wget https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/GRCh38_gencode_v4
 tar zxvf GRCh38_gencode_v44_CTAT_lib_Oct292023.plug-n-play.tar.gz
 ```
 
+Snakemake will automatically install the required SComatic and BnpC environments the first time it runs.
