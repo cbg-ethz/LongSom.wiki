@@ -57,7 +57,11 @@ User:
   cancer_cell_type: 'HGSOC'
 ```
 
+By default, LongSom uses the installed reference in `ref/GRCh38_gencode_v44_CTAT_lib_Oct292023.plug-n-play/ctat_genome_lib_build_dir/` that needs to be downloaded as reference (see [Install Wiki](https://github.com/cbg-ethz/LongSom/wiki/LongSom-Installation#download-genometranscriptome-reference)). Users can instead define their own reference by setting an absolute path in `config/config.yaml` instead of:
 
-
+```
+Reference:
+  genome: ref/GRCh38_gencode_v44_CTAT_lib_Oct292023.plug-n-play/ctat_genome_lib_build_dir/ref_genome.fa
+```
  
 
