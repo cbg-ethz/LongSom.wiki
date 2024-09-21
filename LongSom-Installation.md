@@ -3,31 +3,32 @@
 - [Conda](https://conda.io/projects/conda/en/latest/index.html) 27.+
 - [Singularity](https://sylabs.io/docs/)
 
-### Clone repository
+## Clone repository
 First, download LongSom from github and change to the directory:
 ```bash
 git clone https://github.com/cbg-ethz/LongSom
 cd LongSom
 ```
-### Create a conda environment with Snakemake
+
+## Create a conda environment with Snakemake
 For more information, visit [Snakemake's installation guide](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html).
 
 ```bash
 conda install -n base -c conda-forge mamba
 mamba create -c conda-forge -c bioconda -n LongSom snakemake
 ```
-
-### Activate the environment
-```bash
-conda activate LongSom
-```
-This environment should be activated each time you want to use LongSom.
-
 Note: LongSom comes with a Slurm scheduler's profile. If you are planning on using Slurm, please install the Slurm executor:
 ```bash
 conda activate LongSom
 mamba install bioconda::snakemake-executor-plugin-slurm
 ```
+## Activate the environment
+```bash
+conda activate LongSom
+```
+This environment should be activated each time you want to use LongSom.
+
+
 
 ### Install CTAT-LR-fusion
 Download the similarity file (simg, 1GB). For more information, please visit [CTAT-LR-fusion's Wiki](https://github.com/TrinityCTAT/CTAT-LR-fusion/wiki#installing-ctat-lr-fusion). 
